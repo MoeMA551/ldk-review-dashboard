@@ -29,6 +29,22 @@
             <h3>Expedia</h3>
             <p id="expedia">---</p>
         </div>
+        <div class="review-card">
+            <h3>HostelWorld</h3>
+            <p id="hostelworld">---</p>
+        </div>
+        <div class="review-card">
+            <h3>Rakuten</h3>
+            <p id="rakuten">---</p>
+        </div>
+        <div class="review-card">
+            <h3>Jalan</h3>
+            <p id="jalan">---</p>
+        </div>
+        <div class="review-card">
+            <h3>Google</h3>
+            <p id="google">---</p>
+        </div>
     </div>
 
 </body>
